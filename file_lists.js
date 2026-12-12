@@ -1,13 +1,12 @@
 const ALPHABETIC_INDEX = [
-  "A Comme Amour - Clyaderman",
   "A Love Dream - Liszt",
   "Air on the G String - Bach",
   "Arioso - Bach",
   "Au Clair de la lune",
   "Auld Lang Syne",
+  "Autumn Leaves - Kosma",
   "Ave Maria - Bach-Gounod",
   "Ave Maria - Schubert",
-  "Ballade Pour Adeline - Clyaderman",
   "Bridal March - Wagner",
   "Clair de Lune - Debussy",
   "Consolation No 3 - Liszt",
@@ -26,7 +25,6 @@ const ALPHABETIC_INDEX = [
   "Impromptu in G flat major - Schubert",
   "In a Monastery Garden - Ketelbey",
   "Intermezzo - Mascagni",
-  "Intermezzo Op 118 No 2 - Brahms",
   "Jesu, Joy of Man\'s Desiring - JS Bach",
   "Joyous Farmer - Schumann",
   "La Paloma - Yradier",
@@ -35,7 +33,6 @@ const ALPHABETIC_INDEX = [
   "Londonderry Air",
   "Long, Long Ago",
   "Love Story",
-  "Mariage d\'Amour - Clyaderman",
   "Meditation - Massenet",
   "Melody in F - Rubinstein",
   "Minuet - Boccherini",
@@ -47,7 +44,6 @@ const ALPHABETIC_INDEX = [
   "Musette - JS Bach",
   "My Old Kentucky Home",
   "My Tribute - Crouch",
-  "My Way - Frank Sinatra",
   "Nocturne Op 9 No 2 - Chopin",
   "O Divine Redeemer - Gounod",
   "O Sole Mio - Eduardo di Capua",
@@ -89,10 +85,6 @@ const ALPHABETIC_INDEX = [
 
 const ALPHABETIC_PAGES = [
   "about",
-  "A Comme Amour - Clyaderman",
-  "A Comme Amour - Clyaderman2",
-  "A Comme Amour - Clyaderman3",
-  "A Comme Amour - Clyaderman4",
   "A Love Dream - Liszt",
   "A Love Dream - Liszt2",
   "A Love Dream - Liszt3",
@@ -108,15 +100,14 @@ const ALPHABETIC_PAGES = [
   "Arioso - Bach",
   "Au Clair de la lune",
   "Auld Lang Syne",
+  "Autumn Leaves - Kosma",
+  "Autumn Leaves - Kosma2",
+  "Autumn Leaves - Kosma3",
   "Ave Maria - Bach-Gounod",
   "Ave Maria - Bach-Gounod2",
   "Ave Maria - Bach-Gounod3",
   "Ave Maria - Schubert",
   "Ave Maria - Schubert2",
-  "Ballade Pour Adeline - Clyaderman",
-  "Ballade Pour Adeline - Clyaderman2",
-  "Ballade Pour Adeline - Clyaderman3",
-  "Ballade Pour Adeline - Clyaderman4",
   "Bridal March - Wagner",
   "Bridal March - Wagner2",
   "Clair de Lune - Debussy",
@@ -204,11 +195,6 @@ const ALPHABETIC_PAGES = [
   "Intermezzo - Mascagni",
   "Intermezzo - Mascagni2",
   "Intermezzo - Mascagni3",
-  "Intermezzo Op 118 No 2 - Brahms",
-  "Intermezzo Op 118 No 2 - Brahms2",
-  "Intermezzo Op 118 No 2 - Brahms3",
-  "Intermezzo Op 118 No 2 - Brahms4",
-  "Intermezzo Op 118 No 2 - Brahms5",
   "Jesu, Joy of Man\'s Desiring - JS Bach",
   "Jesu, Joy of Man\'s Desiring - JS Bach2",
   "Jesu, Joy of Man\'s Desiring - JS Bach3",
@@ -227,13 +213,6 @@ const ALPHABETIC_PAGES = [
   "Love Story",
   "Love Story2",
   "Love Story3",
-  "Mariage d\'Amour - Clyaderman",
-  "Mariage d\'Amour - Clyaderman2",
-  "Mariage d\'Amour - Clyaderman3",
-  "Mariage d\'Amour - Clyaderman4",
-  "Mariage d\'Amour - Clyaderman5",
-  "Mariage d\'Amour - Clyaderman6",
-  "Mariage d\'Amour - Clyaderman7",
   "Meditation - Massenet",
   "Meditation - Massenet2",
   "Meditation - Massenet3",
@@ -282,9 +261,6 @@ const ALPHABETIC_PAGES = [
   "My Tribute - Crouch7",
   "My Tribute - Crouch8",
   "My Tribute - Crouch9",
-  "My Way - Frank Sinatra",
-  "My Way - Frank Sinatra2",
-  "My Way - Frank Sinatra3",
   "Nocturne Op 9 No 2 - Chopin",
   "Nocturne Op 9 No 2 - Chopin2",
   "Nocturne Op 9 No 2 - Chopin3",
@@ -849,14 +825,3 @@ const NUMERIC_PAGES = [
   "Wedding March - Mendelssohn6"
 ];  // end NUMERIC_PAGES
 */
-
-
-/////////////////////////////////////////////////////////////////////
-// HELP_PAGES
-const HELP_PAGES = [
-  "help",
-  "help2",
-  "help3",
-  "help4"
-];
-// end HELP_PAGES
