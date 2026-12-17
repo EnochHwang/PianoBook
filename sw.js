@@ -1,4 +1,4 @@
-var CACHE_NAME = 'PianoBook-cache-v2.2';
+var CACHE_NAME = 'PianoBook-cache-v2.3';
 
 // include all the files for offline access
 const CACHE_FILES = [
